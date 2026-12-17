@@ -34,10 +34,10 @@ Une ligne par étape de la partie 1 (étapes 0 à 3). Le statut prend l'une des 
 
 | Étape | Tâche | Responsable principal | Aide apportée par | Statut | Commits (hash courts) |
 |---|---|---|---|---|---|
-| 0 | Installation FlightPHP, layout, header, footer, extraction du CSS (`style.css`), chemins `/assets/images` |Riantsoa | | | |
-| 1 | Table `categorie`, menu, bande, vignettes et footer issus de la base | |Felana | | |
-| 2 | Table `produit`, page `/produits` et filtre par catégorie, nouveautés de l'accueil | | | | |
-| 3 | Fiche produit dynamique (prix, quantité et total), produits similaires | | | | |
+| 0 | Installation FlightPHP, layout, header, footer, extraction du CSS (`style.css`), chemins `/assets/images` |Riantsoa |amis | | |
+| 1 | Table `categorie`, menu, bande, vignettes et footer issus de la base | Felana|amis| | |
+| 2 | Table `produit`, page `/produits` et filtre par catégorie, nouveautés de l'accueil | Riantsoa| ChatGPT| | |
+| 3 | Fiche produit dynamique (prix, quantité et total), produits similaires | Felana|ChatGPT | | |
 
 ---
 
@@ -48,7 +48,7 @@ Une entrée par séance de travail et par personne. Écrire l'entrée au moment 
 | Date | Début | Fin | Auteur | Étape | Travail réalisé | Fichiers touchés | Commit(s) | Résultat (OK, partiel, bloqué) |
 |---|---|---|---|---|---|---|---|---|
 | *Exemple* 17/12/2026 | 08:30 | 09:10 | Prénom NOM | 1 | Création de `categorie`, fonction `liste_categories()`, menu et vignettes de l'accueil en boucle | `sql/schema.sql`, `app/models/categorie.php`, `app/views/partials/header.php`, `app/views/home.php` | `a1b2c3d` | OK |
-| | | | | | | | | |
+| 17-12-2026| 09:10:10| | MAMIZO Ida Riantosa| | | | | |
 | | | | | | | | | |
 | | | | | | | | | |
 
