@@ -12,10 +12,10 @@
 |---|---|
 | Promotion / groupe | DSP6|
 | Date du TD |17 Decembre 2026 |
-| Dépôt Git (URL) | |
+| Dépôt Git (URL) | https://github.com/Riantsoa07/ecommerce4891-4911.git|
 | Branche rendue | `main` |
 | Dernier commit rendu (hash) | |
-| Lien vers le dépôt public ou accès donné à l'enseignant | |
+| Lien vers le dépôt public ou accès donné à l'enseignant | https://github.com/Riantsoa07/ecommerce4891-4911.git|
 
 ### Membres du groupe
 
@@ -62,52 +62,64 @@ Un bloc par prompt. Copier le modèle.
 
 ### Prompt n° 1
 
-- **Date et heure :**
-- **Auteur :** Prénom NOM
-- **Outil et modèle :** (exemple : Claude Sonnet, ChatGPT, GitHub Copilot)
-- **Étape concernée :**
-- **Objectif visé :**
+- **Date et heure :**17/12/2026 – vers 09:38
+- **Auteur :** MAMIZO Ida Riantsoa
+- **Outil et modèle :** ChatGPT – GPT-6
+- **Étape concernée :**Intégration du design Hexashop
+- **Objectif visé :**Comprendre le rôle du CSS et son fonctionnement dans l'affichage du site.
 
 **Prompt envoyé :**
 
 ```text
-(coller ici le prompt complet)
+Explique-moi comment fonctionne le design du template Hexashop,
+le rôle des fichiers CSS et comment ils sont liés aux pages
+de mon application.
 ```
 
 **Réponse de l'IA (résumé en 2 à 5 lignes) :**
-
+L'IA a expliqué le rôle des fichiers CSS dans la présentation du site.
+Elle a également expliqué comment les feuilles de style sont liées
+aux pages HTML/PHP pour afficher les couleurs, les tailles,
+les espacements et la mise en page.
 > ...
 
 **Utilisation de la réponse :** `utilisée telle quelle` / `utilisée après modification` / `rejetée`
 
-- **Modifications faites par l'étudiant et raison :**
-- **Vérification :** comment la réponse a été testée (exécution, comparaison avec la page correspondante de `template/version-A` dans le navigateur, lecture du code)
-- **Fichier(s) et commit concernés :**
-- **Explication personnelle :** expliquer en 2 phrases le fonctionnement du code obtenu, avec les mots de l'étudiant
+- **Modifications faites par l'étudiant et raison :** Les explications ont été adaptées aux fichiers réellement présents dans le projet afin de mieux comprendre leur utilisation.
+- **Vérification :** Lecture du fichier CSS, vérification de son lien dans layout.php et observation du rendu dans le navigateur
+- **Fichier(s) et commit concernés :** public/assets/css/style.css, public/assets/images/, app/views/layout.php. Commit : à compléter.
+- **Explication personnelle :**  public/assets/css/style.css, public/assets/images/, app/views/layout.php. Commit : à compléter.
+
+Explication personnelle : Le fichier CSS sert à définir l'apparence du site, comme les couleurs, les dimensions et les espacements
 
 ### Prompt n° 2
 
-- **Date et heure :**
-- **Auteur :**
-- **Outil et modèle :**
-- **Étape concernée :**
-- **Objectif visé :**
+- **Date et heure :** 17/12/2026 – vers 09:20
+- **Auteur :**RAFALIARISOA Felaniaina Lucie
+- **Outil et modèle :**ChatGPT – GPT-6
+- **Étape concernée :**Développement de l'application e-commerce avec FlightPHP et SQLite.
+- **Objectif visé :**Obtenir une application e-commerce fonctionnelle, organisée en plusieurs fichiers et respectant l'architecture demandée.
 
 **Prompt envoyé :**
 
 ```text
+Explique-moi comment fonctionne ce projet e-commerce avec PHP,
+FlightPHP et SQLite. Aide-moi à comprendre le rôle de chaque fichier
+et comment les différentes parties communiquent entre elles.
 ```
 
 **Réponse de l'IA (résumé) :**
-
+L'IA a expliqué l'organisation du projet et le rôle des différents fichiers.
+Elle a présenté le fonctionnement des routes, des modèles et des vues,
+ainsi que la communication avec la base de données SQLite.
 > ...
 
-**Utilisation de la réponse :**
+**Utilisation de la réponse :** utilisée après modification
 
-- **Modifications faites par l'étudiant et raison :**
-- **Vérification :**
-- **Fichier(s) et commit concernés :**
-- **Explication personnelle :**
+- **Modifications faites par l'étudiant et raison :** Les explications ont été reformulées et adaptées à la structure réelle du projet pour mieux comprendre le fonctionnement de chaque fichier.
+- **Vérification :**Lecture des fichiers PHP, vérification des routes et observation du fonctionnement de l'application dans le navigateur.
+- **Fichier(s) et commit concernés :**public/index.php, app/models/, app/views/, data/shop.db. Commit : à compléter
+- **Explication personnelle :**Les routes permettent d'accéder aux différentes pages du site. Les modèles récupèrent les informations dans la base SQLite et les vues affichent ces informations à l'utilisateur
 
 *(ajouter autant de blocs que nécessaire)*
 
@@ -115,8 +127,8 @@ Un bloc par prompt. Copier le modèle.
 
 | N° | Auteur | Étape | Utilisation (telle quelle, modifiée, rejetée) | Commit |
 |---|---|---|---|---|
-| 1 | | | | |
-| 2 | | | | |
+| 1 |Riantsoa | Développement de l'application e-commerce| Modifie| |
+| 2 |FELANA | ntégration du design Hexashop|Modifie | |
 
 ---
 
@@ -124,7 +136,9 @@ Un bloc par prompt. Copier le modèle.
 
 | Date | Auteur | Étape | Problème (message d'erreur exact) | Cause trouvée | Solution appliquée | Source utilisée (cours, documentation, IA, camarade) |
 |---|---|---|---|---|---|---|
-| | | | | | | |
+| 17/12/2026 | MAMIZO Ida Riantsoa | Accès au dossier du projet | `bash: cd: ecommerce-flightphp-partie1: Aucun fichier ou dossier de ce nom` | Le dossier du projet avait été renommé `ecommerce`. | Utiliser la commande `cd ecommerce` pour accéder au bon dossier. | IA |
+| 17/12/2026 | MAMIZO Ida Riantsoa | Lancement de l'application PHP | `Failed to open stream: No such file or directory` concernant `vendor/autoload.php` | Les dépendances Composer n'étaient pas encore installées. | Exécuter `composer install` depuis le dossier racine du projet. | IA, documentation Composer |
+| 17/12/2026 | MAMIZO Ida Riantsoa | Intégration du design | Le design obtenu ne correspondait pas exactement au template original Hexashop. | Les fichiers CSS originaux du template n'étaient pas encore retrouvés et intégrés. | Rechercher les fichiers originaux du template et vérifier les chemins des ressources. | IA 
 
 ---
 
@@ -140,8 +154,8 @@ git shortlog -sne --all
 
 | Membre | Nombre de commits | Part estimée du travail (%) | Parties réalisées |
 |---|---|---|---|
-| | | | |
-| | | | |
+| Riantsoa| 4| | Mise en place et compréhension du projet e-commerce, lancement de l'application et intégration du design.|
+| Felana| | 3| |
 
 ### Questions de compréhension (réponses individuelles, 3 lignes maximum)
 
