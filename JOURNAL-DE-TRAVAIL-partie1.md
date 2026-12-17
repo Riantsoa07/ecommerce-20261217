@@ -48,9 +48,9 @@ Une entrée par séance de travail et par personne. Écrire l'entrée au moment 
 | Date | Début | Fin | Auteur | Étape | Travail réalisé | Fichiers touchés | Commit(s) | Résultat (OK, partiel, bloqué) |
 |---|---|---|---|---|---|---|---|---|
 | *Exemple* 17/12/2026 | 08:30 | 09:10 | Prénom NOM | 1 | Création de `categorie`, fonction `liste_categories()`, menu et vignettes de l'accueil en boucle | `sql/schema.sql`, `app/models/categorie.php`, `app/views/partials/header.php`, `app/views/home.php` | `a1b2c3d` | OK |
-| 17-12-2026| 09:10:10| | MAMIZO Ida Riantosa| | | | | |
-| | | | | | | | | |
-| | | | | | | | | |
+| 17-12-2026| 09:10| 10:12| MAMIZO Ida Riantosa| 0|Css et l'image avec creation footer et header |footer.php et header.php | code| ok|
+| 17-12-2026| 09:10| 10:12| RAFALIARISOA Felaniaina Lucie| 1|creation du code produit et views | produit.php et home,fiche|produit |ok|
+| 17-12-2026 |10:20 | 11:30| MAMIZO Ida Riantosa| 2 et 3|Faire le fiche dynamique du produit |index |accueil | ok|
 
 ---
 
